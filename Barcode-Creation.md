@@ -78,7 +78,7 @@ The hardroll cart count increases for every new entry. For example, two producti
 ## Result of Factory Production
 
 ```
-1. Selects the Customer ID from the `/bpl_customers` table based on the Customer Name selected and adds the ID to the `/bpl_production` table.
-2. Selects the Product ID from the `/bpl_products` table based on the Product Name selected and adds the ID to the `/bpl_production` table.
-3. The data is inserted into the `/bpl_production` table.
+1. Selects the Customer ID from the `bpl_customers` table based on the Customer Name selected and adds the ID to the `/bpl_production` table.
+2. Selects the Product ID from the `bpl_products` table based on the Product Name selected and adds the ID to the `/bpl_production` table.
+3. The data is inserted into the `bpl_production` table.
 ```
