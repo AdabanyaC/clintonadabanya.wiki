@@ -7,6 +7,8 @@ sidebar_label: "Barcode Creation"
 
 This is also known as barcode creation or Jumboreel creation. It is used in the factory to generate barcodes for Jumboreels.
 
+`URL: /bil/bpl_production#new`
+
 ## Creating Barcodes for Jumboreels
 
 The following fields are required when creating barcodes for Jumboreels.
